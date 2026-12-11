@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pet Shop e Casa de Ração Agropet Molina</title>
+<meta name="description" content="Pet Shop e Casa de Ração Agropet Molina — Pet Shop — em Rebelo, Garça — nota 5,0">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%23f6efe3%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2256%25%22%20text-anchor%3D%22middle%22%20font-family%3D%22serif%22%20font-size%3D%2234%22%20fill%3D%22%231e2b24%22%3EPS%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  --bg:#f6efe3; --bg-2:#fbf6ec; --fg:#1e2b24; --muted:#63736a;
+  --line:#e2d5c1; --card:#fffbf4; --forest:#1f4d3d; --forest-2:#153a2d;
+  --accent:#d97757; --gold:#c99a4b;
+  --display:'Fraunces', Georgia, serif; --body:'Manrope', system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);line-height:1.6;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:100;pointer-events:none;opacity:.5;background-image:radial-gradient(rgba(30,43,36,.05) 1px, transparent 1px);background-size:5px 5px}
+img{max-width:100%}
+a{color:inherit}
+::selection{background:var(--accent);color:#fff}
+.wrap{max-width:1220px;margin:0 auto;padding:0 44px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;margin:0 0 18px;font-size:.72rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--accent)}
+h1,h2,h3{font-family:var(--display);font-weight:600;color:var(--fg);margin:0}
+h1{font-size:clamp(2.7rem, 5.7vw, 5.5rem);line-height:.96;letter-spacing:-.035em;margin-bottom:22px}
+h1.name-long{font-size:clamp(2.2rem,4.6vw,4.2rem)}
+h2{font-size:clamp(2rem,3.9vw,3.3rem);line-height:1.02;letter-spacing:-.025em}
+
+header.top{position:sticky;top:0;z-index:60;background:color-mix(in srgb, var(--bg) 88%, transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:18px;padding-bottom:18px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-family:var(--display);font-size:1.25rem;font-weight:600;letter-spacing:-.02em;color:var(--forest);white-space:nowrap}
+.brand-mark{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--forest);color:#fff;font-family:var(--body);font-size:.8rem;font-weight:800;letter-spacing:.02em}
+nav{display:flex;align-items:center;gap:26px}
+nav a{font-size:.86rem;font-weight:600;text-decoration:none;color:var(--fg);opacity:.78}
+nav a:hover{opacity:1;color:var(--accent)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;background:var(--forest);color:#fff;text-decoration:none;font-weight:700;font-size:.92rem;border:1px solid var(--forest);transition:transform .2s ease, background .2s ease}
+.btn:hover{transform:translateY(-2px);background:var(--forest-2)}
+.btn .arr{font-size:1rem;line-height:1}
+.btn.ghost{background:transparent;color:var(--forest);border-color:color-mix(in srgb, var(--forest) 30%, transparent)}
+.btn.ghost:hover{background:var(--forest);color:#fff}
+.btn.small{padding:10px 18px;font-size:.82rem}
+
+.hero{display:grid;grid-template-columns:1.02fr .98fr;gap:56px;align-items:center;padding:64px 0 72px}
+.hero-copy{min-width:0}
+.intro{font-size:1.08rem;color:var(--muted);max-width:46ch;margin:0 0 30px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.proof{margin-top:26px;font-size:.9rem;color:var(--muted);display:flex;align-items:center;gap:12px}
+.proof strong{font-family:var(--display);font-size:1.6rem;color:var(--forest);font-weight:600;line-height:1}
+.hero-media{position:relative;isolation:isolate}
+.hero-media::before{content:"";position:absolute;inset:-26px -18px 40px 26px;background:radial-gradient(circle at 70% 20%, color-mix(in srgb, var(--accent) 26%, transparent), transparent 62%);z-index:-1;border-radius:50%}
+.frame{position:relative;aspect-ratio:4/5;border-radius:280px 280px 28px 28px;overflow:hidden;background:var(--line);box-shadow:0 30px 70px -30px rgba(21,58,45,.5)}
+.hero-photo{width:100%;height:100%;object-fit:cover;object-position:center 38%;display:block}
+.hero-fallback{width:100%;height:100%;display:grid;place-items:center;font-family:var(--display);font-size:5rem;color:var(--forest)}
+.cat-pill{position:absolute;top:18px;left:18px;background:rgba(255,251,244,.92);backdrop-filter:blur(6px);padding:7px 13px;border-radius:999px;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--forest)}
+.rating-card{position:absolute;left:-18px;bottom:24px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 18px;box-shadow:0 18px 40px -22px rgba(21,58,45,.55);display:grid;grid-template-columns:auto auto;column-gap:12px;align-items:center}
+.rating-card .num{font-family:var(--display);font-size:2rem;line-height:1;color:var(--forest)}
+.rating-card .stars{color:var(--gold);font-size:.9rem;letter-spacing:.08em}
+.rating-card .label{grid-column:1/-1;font-size:.72rem;color:var(--muted);margin-top:4px}
+
+.info-bar{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg-2)}
+.info-in{display:flex;flex-wrap:wrap;gap:12px 34px;padding-top:16px;padding-bottom:16px;font-size:.82rem;color:var(--muted)}
+.info-in span,.info-in a{display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+.info-in b{color:var(--fg);font-weight:700}
+
+section{padding:84px 0;border-top:1px solid var(--line)}
+section:first-of-type{border-top:none}
+.split{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.lead{font-size:1.12rem;color:var(--muted);margin:0}
+.about-copy p{margin:0 0 16px}
+.about-copy p:last-child{margin-bottom:0}
+.about-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:30px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.stat b{display:block;font-family:var(--display);font-size:1.7rem;line-height:1;color:var(--forest)}
+.stat span{font-size:.74rem;color:var(--muted)}
+
+.services{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;counter-reset:s}
+.services li{counter-increment:s;position:relative;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px 26px 26px;transition:transform .25s ease, border-color .25s ease}
+.services li::before{content:"0" counter(s);display:block;font-family:var(--display);font-size:.9rem;color:var(--accent);margin-bottom:18px}
+.services li:hover{transform:translateY(-4px);border-color:color-mix(in srgb, var(--forest) 35%, var(--line))}
+.services li strong{display:block;font-family:var(--display);font-size:1.35rem;font-weight:600;line-height:1.1;margin-bottom:8px;color:var(--forest)}
+.services li span{font-size:.92rem;color:var(--muted)}
+
+.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.steps li{display:flex;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px}
+.steps li .num{flex:0 0 auto;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--forest);color:#fff;font-weight:800;font-size:.9rem}
+.steps li strong{display:block;font-family:var(--display);font-size:1.15rem;font-weight:600;color:var(--forest);margin-bottom:4px}
+.steps li div div{font-size:.9rem;color:var(--muted)}
+
+.reviews-section{background:var(--forest);color:#f3eadb;border-top:none}
+.reviews-section h2{color:#fff}
+.reviews-section .eyebrow{color:#c8d8cf}
+.reviews-section .eyebrow::before{background:var(--accent)}
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.review{margin:0;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:22px;padding:24px}
+.review-head{display:flex;gap:12px;align-items:center;margin-bottom:12px}
+.avatar{width:42px;height:42px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.8rem}
+.review-head strong{display:block;font-size:.92rem;color:#fff}
+.review-head .when,.review-head .rating{display:block;color:#c8d8cf;font-size:.76rem}
+.review-head .rating{color:var(--gold);letter-spacing:.08em}
+.review blockquote{margin:0;white-space:pre-line;font-size:.94rem;color:#f3eadb}
+
+.hours{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.hours tr{border-bottom:1px solid var(--line)}
+.hours tr:last-child{border-bottom:none}
+.hours th,.hours td{text-align:left;padding:14px 18px;font-weight:400;font-size:.92rem}
+.hours th{color:var(--fg);font-weight:600}
+.hours td{text-align:right;color:var(--muted)}
+.hours tr.is-today{background:color-mix(in srgb, var(--forest) 8%, var(--card))}
+.hours tr.is-today th{color:var(--forest);font-weight:800}
+.hours tr.is-closed td{color:var(--muted);font-style:italic}
+.hours em{font-style:normal;font-size:.66rem;text-transform:uppercase;letter-spacing:.08em;background:var(--forest);color:#fff;padding:2px 7px;border-radius:999px;margin-left:6px}
+.chips{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{padding:8px 15px;background:var(--card);border:1px solid var(--line);border-radius:999px;font-size:.84rem;color:var(--fg)}
+.faq-item{padding:20px 0;border-bottom:1px solid var(--line)}
+.faq-item summary{cursor:pointer;font-family:var(--display);font-weight:600;font-size:1.12rem;color:var(--forest);list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";font-family:var(--body);font-weight:400;color:var(--accent)}
+.faq-item[open] summary::after{content:"–"}
+.faq-item p{margin:12px 0 0;color:var(--muted);font-size:.94rem;max-width:70ch}
+
+.cta{padding:110px 0;background:var(--forest-2);color:#fff;border-top:none;text-align:center;position:relative;overflow:hidden}
+.cta::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;border:1px solid rgba(255,255,255,.12);top:-260px;left:-120px}
+.cta::after{content:"";position:absolute;width:380px;height:380px;border-radius:50%;border:1px solid rgba(255,255,255,.1);bottom:-220px;right:-80px}
+.cta .wrap{position:relative}
+.cta h2{color:#fff;max-width:16ch;margin:0 auto 16px}
+.cta p{color:#c8d8cf;margin:0 auto 30px;max-width:52ch}
+.cta .btn{background:var(--accent);border-color:var(--accent)}
+.cta .btn:hover{background:#c86545}
+footer{padding:34px 0;font-size:.8rem;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;border-top:1px solid var(--line)}
+footer a{color:inherit}
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;gap:40px;padding:40px 0 56px}
+  .hero-media{max-width:520px;width:100%;margin:0 auto}
+  .split{grid-template-columns:1fr;gap:28px}
+  header.top nav{display:none}
+}
+@media (max-width:640px){
+  .wrap{padding:0 22px}
+  header.top .top-in{padding-top:14px;padding-bottom:14px}
+  .brand{font-size:1.05rem}
+  .brand-mark{width:32px;height:32px}
+  h1{font-size:clamp(2.3rem,10vw,3.2rem)}
+  .hero{padding:26px 0 44px}
+  .frame{aspect-ratio:1/1;border-radius:24px}
+  .rating-card{left:10px;bottom:12px;padding:10px 14px}
+  .rating-card .num{font-size:1.5rem}
+  .cat-pill{top:12px;left:12px;font-size:.64rem}
+  .actions .btn{width:100%;justify-content:center}
+  section{padding:56px 0}
+  .about-stats{grid-template-columns:1fr 1fr 1fr;gap:8px}
+  .stat{padding:12px}
+  .stat b{font-size:1.35rem}
+  .stat span{font-size:.66rem}
+  .cta{padding:72px 0}
+  footer{flex-direction:column}
+  .info-in{gap:8px 18px;font-size:.76rem}
+}
+</style>
+
+<style id="gm-extra-style">
+:root {
+  --g-bg: #f6efe3;
+  --g-ink: #1e2b24;
+  --g-muted: color-mix(in srgb, #1e2b24 50%, #f6efe3);
+  --g-line: color-mix(in srgb, #1e2b24 12%, #f6efe3);
+  --g-card: color-mix(in srgb, #f6efe3 70%, #1e2b24 4%);
+  --sans: 'Fraunces', 'Manrope', system-ui, sans-serif;
+  --serif: 'Fraunces', Georgia, serif;
+}
+.gmx { font-family: var(--sans); width: min(1180px, calc(100% - 80px)); margin: 64px auto; }
+img { max-width: 100%; }
+.hero > * { min-width: 0; }
+@media (max-width: 860px) { .gmx { width: calc(100% - 48px); } }
+@media (max-width: 600px) { .gmx { width: calc(100% - 32px); } }
+.gmx h2 { font-family: var(--serif); font-size: 2rem; margin: 0 0 8px; color: var(--g-ink); }
+.gmx .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: 12px; color: var(--g-muted); margin-bottom: 6px; }
+.gmx .lead { color: var(--g-muted); margin: 0 0 24px; max-width: 64ch; }
+.gmx-gallery .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+@media (max-width: 600px) { .gmx-gallery .grid { grid-template-columns: 1fr; } }
+.gmx-shot { margin: 0; background: var(--g-card); border: 1px solid var(--g-line); border-radius: 14px; overflow: hidden; }
+.gmx-shot:first-child { grid-column: span 2; }
+@media (max-width: 600px) { .gmx-shot:first-child { grid-column: auto; } }
+.gmx-shot img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
+.gmx-shot:hover img { transform: scale(1.035); }
+.gmx-shot figcaption { padding: 8px 12px; font-size: 13px; color: var(--g-muted); }
+.gmx-data .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 760px) { .gmx-data .cards { grid-template-columns: 1fr; } }
+.gmx-card { padding: 16px; border: 1px solid var(--g-line); border-radius: 14px; background: var(--g-card); min-width: 0; overflow-wrap: anywhere; }
+.gmx-card-wide { grid-column: span 2; }
+@media (max-width: 760px) { .gmx-card-wide { grid-column: auto; } }
+.gmx-card h3 { font-family: var(--serif); margin: 0 0 10px; font-size: 1.1rem; }
+.gmx-card p, .gmx-card li { font-size: 14px; color: var(--g-ink); }
+.gmx-card ul { padding-left: 18px; margin: 6px 0; }
+.gmx-rating { display: flex; align-items: baseline; gap: 8px; font-family: var(--serif); }
+.gmx-rating .num { font-size: 2.4rem; font-weight: 700; }
+.gmx-rating .stars { color: var(--g-muted); }
+.gmx-bars { display: grid; grid-template-columns: 60px 1fr 40px; align-items: center; gap: 8px; margin-top: 6px; font-size: 13px; }
+.gmx-bars .bar { height: 8px; background: var(--g-line); border-radius: 4px; overflow: hidden; }
+.gmx-bars .bar > i { display: block; height: 100%; background: var(--g-ink); }
+.gmx-chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; list-style: none; }
+.gmx-chips li { padding: 4px 10px; border: 1px solid var(--g-line); border-radius: 999px; font-size: 12px; }
+.gmx-attrib { margin-top: 18px; font-size: 12px; color: var(--g-muted); }
+.gmx-more { margin-top: 18px; border: 1px solid var(--g-line); border-radius: 14px; padding: 14px 18px; background: var(--g-card); }
+.gmx-more summary { cursor: pointer; color: var(--g-ink); font-size: 14px; }
+.gmx-more .grid { margin-top: 14px; }
+details.gmx-technical { font-size: 12px; color: var(--g-muted); }
+details.gmx-technical summary { cursor: pointer; padding: 8px 0; }
+.gmx-btns a { display: inline-block; margin-right: 8px; margin-top: 6px; padding: 6px 10px; border: 1px solid var(--g-line); border-radius: 999px; text-decoration: none; color: var(--g-ink); font-size: 12px; }
+@media (max-width: 640px) {
+  header { flex-wrap: wrap; align-items: flex-start; gap: 8px 16px; }
+  header nav { width: 100%; display: flex; flex-wrap: wrap; gap: 6px 16px; }
+  header nav a { margin-left: 0; }
+}
+</style></head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top"><span class="brand-mark">PS</span><span>Pet Shop e Casa de Ração Agropet Molina</span></a>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#fotos">Fotos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn small" href="https://wa.me/5514981768204" target="_blank" rel="noopener">WhatsApp <span class="arr">↗</span></a>
+  </div>
+</header>
+
+<div class="wrap">
+  <section class="hero" id="top">
+    <div class="hero-copy">
+      <p class="eyebrow">Pet Shop · Rebelo, Garça</p>
+      <h1 class="long">Pet Shop e Casa de Ração Agropet Molina: cuidado diario para quem voce ama</h1>
+      <p class="intro">Em Rebelo, Garça, banho, tosa e racoes para o seu pet.</p>
+      <div class="actions">
+        <a class="btn" href="#contato">Agendar banho e tosa <span class="arr">↗</span></a>
+        <a class="btn ghost" href="https://www.google.com/maps/place/Pet+Shop+e+Casa+de+Ra%C3%A7%C3%A3o+Agropet+Molina/@-22.21258,-49.6548,13z/data=!4m6!3m5!1s0x94bfb9ded009e81d:0x103b961991a834f2!8m2!3d-22.2099339!4d-49.6665845!16s%2Fg%2F11ryctnb0s?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Ver no Google Maps</a>
+      </div>
+      <p class="proof"><strong>5,0</strong> com 97 avaliacoes no Google</p>
+    </div>
+    <div class="hero-media">
+      <div class="frame">
+        <img class="hero-photo" src="assets/foto-1.jpg" alt="Pet Shop e Casa de Ração Agropet Molina" loading="eager" decoding="async">
+        <span class="cat-pill">Pet Shop</span>
+      </div>
+      <div class="rating-card"><span class="num">5,0</span><span class="stars">★★★★★</span><span class="label">97 avaliações no Google</span></div>
+    </div>
+  </section>
+</div>
+
+<div class="info-bar">
+  <div class="wrap info-in">
+    <span><b>Endereço</b> R. Carlos Ferrari, 1341, Rebelo, Garça - São Paulo, 17400-000</span>
+    <span><b>Hoje</b> 09:30–19:30</span>
+    <a href="tel:14981768204"><b>(14) 98176-8204</b></a>
+  </div>
+</div>
+
+<div class="wrap">
+  <section id="sobre" class="split">
+    <div>
+      <p class="eyebrow">Sobre</p>
+      <h2>Um cuidado que começa no primeiro olhar.</h2>
+    </div>
+    <div class="about-copy">
+      <p class="lead">Em Rebelo, Garça, banho, tosa e racoes para o seu pet.</p>
+      <p>Atendimento próximo, ambiente acolhedor e tudo o que o seu pet precisa em um só lugar — do banho e tosa à farmácia e ao cuidado veterinário.</p>
+      <div class="about-stats">
+        <div class="stat"><b>5,0</b><span>nota no Google</span></div>
+        <div class="stat"><b>97</b><span>avaliações</span></div>
+        <div class="stat"><b>4</b><span>fotos publicadas</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicos">
+    <p class="eyebrow">O que fazemos</p>
+    <h2 style="margin-bottom:32px">Cuidado diario</h2>
+    <ul class="services"><li><strong>Banho</strong><span>Shampoo e secagem para deixar o pet cheiroso.</span></li><li><strong>Tosa higienica</strong><span>Regiao intima, patas e ouvidos.</span></li><li><strong>Tosa estilizada</strong><span>Conforme a raca e o estilo.</span></li><li><strong>Tabela de racas</strong><span>Corte adequado a cada tipo de pelo.</span></li><li><strong>Racoes</strong><span>Marcas de qualidade, super premium e premium.</span></li></ul>
+  </section>
+
+  <section id="passos">
+    <p class="eyebrow">Como funciona</p>
+    <h2 style="margin-bottom:32px">Simples do começo ao fim.</h2>
+    <ol class="steps"><li><span class="num">1</span><div class="step-body"><strong>Agendamento</strong><div>Por horario, sem fila.</div></div></li><li><span class="num">2</span><div class="step-body"><strong>Recepcao</strong><div>Pet acomodado com calma.</div></div></li><li><span class="num">3</span><div class="step-body"><strong>Entrega</strong><div>Pet cheiroso e feliz.</div></div></li></ol>
+  </section>
+</div>
+
+<section id="avaliacoes" class="reviews-section">
+  <div class="wrap">
+    <p class="eyebrow">Depoimentos</p>
+    <h2 style="margin-bottom:32px">Quem já foi, voltou.</h2>
+    <div class="reviews"><figure class="review">
+      <div class="review-head"><span class="avatar">MC</span><div><strong>Marcelo costelinha</strong><span class="when">3 anos atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Ótimo, bom produtos atendimento de qualidade ambiente legal, ☺️☺️</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">CS</span><div><strong>Carlos Sitta</strong><span class="when">9 meses atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Ótimo atendimento e bons preços</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">RB</span><div><strong>Ruth Brito</strong><span class="when">3 anos atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Ótimo atendimento e preço bom, super indico 👏👏 …</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">MT</span><div><strong>Maria Thereza dos Santos Pereira</strong><span class="when">2 anos atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Muito bom!  Antedimento de primeira e com preço excelente 👏</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">MB</span><div><strong>Marcelo Bonadio</strong><span class="when">2 anos atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Atendimento rápido pelo telefone, me apresentou uma boa opção ao que procurava, completando o atendimento pelo WhatsApp, com fotos do produto. Loja de fácil localização e bem organizada.</blockquote>
+    </figure></div>
+  </div>
+</section>
+
+<div class="wrap">
+  <section id="horarios" class="split">
+    <div>
+      <p class="eyebrow">Horários</p>
+      <h2>Quando estamos abertos.</h2>
+    </div>
+    <div><table class="hours">
+    <tbody><tr class=" "><th>Segunda</th><td>09:30–19:30</td></tr><tr class=" is-closed"><th>Terca</th><td>Fechado</td></tr><tr class=" "><th>Quarta</th><td>09:30–19:30</td></tr><tr class=" "><th>Quinta</th><td>09:30–19:30</td></tr><tr class="is-today "><th>Sexta <em>hoje</em></th><td>09:30–19:30</td></tr><tr class=" is-closed"><th>Sabado</th><td>Fechado</td></tr><tr class=" "><th>Domingo</th><td>09:00–12:00</td></tr></tbody>
+  </table></div>
+  </section>
+
+  <section id="comodidades" class="split">
+    <div>
+      <p class="eyebrow">Comodidades</p>
+      <h2>Pensado para o seu pet.</h2>
+    </div>
+    <div><ul class="chips"><li>Entrada com acessibilidade para pessoas em cadeira de rodas</li></ul></div>
+  </section>
+
+  <section id="faq">
+    <p class="eyebrow">Dúvidas</p>
+    <h2 style="margin-bottom:18px">Perguntas frequentes</h2>
+    <details class="faq-item"><summary>Atende gatos?</summary><p>Sim, com espaco proprio para felinos.</p></details><details class="faq-item"><summary>Pode levar meu shampoo?</summary><p>Pode, com orientacao do profissional.</p></details><details class="faq-item"><summary>Cao agresivo?</summary><p>Informe no agendamento para atendimento individual.</p></details>
+  </section>
+</div>
+
+
+    <section class="gmx gmx-gallery" id="fotos">
+      <div class="kicker">Google Maps · 4 fotos</div>
+      <h2>Fotos publicas do Pet Shop e Casa de Ração Agropet Molina no Google Maps</h2>
+      <p class="lead">Capa, fotos do perfil e fotos anexadas as avaliacoes, como estao no Google.</p>
+      <details class="gmx-more"><summary>Ver as 4 fotos publicas</summary><div class="grid">
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/grass-cs/AL4_8WjSW9Jfa-diwi3aitrK017ZSCkG1aZnj_lCGH0Ym946OI8Wc0DmzaQlxhysF4zbuN1gj7yuHZqdhsBBXmyg1OcQcbaLYMg0Yor3Us1Fv9tzdczhnwkrnI8NzuK6JAhX0vsItgk=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-1.jpg" alt="Pet Shop e Casa de Ração Agropet Molina — Foto publica (destaque)" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto principal do Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/grass-cs/AABkmLfA7Lm3-TmsS6tCj9nbqUYPnNx1imYFvjMMhTojv_7It6idgKOap2X9UGr_WBdLryiVQ6e9eiRL956BJRJWasa6L3X2VNTXE4SfXhOwyn2m-h29nVtlvb9L55ZFFLKT0Cil0Xwe=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-2.jpg" alt="Pet Shop e Casa de Ração Agropet Molina — Foto de Marcelo costelinha no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de Marcelo costelinha no Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/a-/ALV-UjXFiVj4PJN4fXu986D3I_-2e-relImgwRi4FAafS2ffGwBhnzIw=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-3.jpg" alt="Pet Shop e Casa de Ração Agropet Molina — Foto de Carlos Sitta no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de Carlos Sitta no Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/a/ACg8ocIeoFCNQHTXvQ-7ODIADr7SHN4wxag_Mi2x5iAFn75EjExcMQ=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-4.png" alt="Pet Shop e Casa de Ração Agropet Molina — Foto de Ruth Brito no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de Ruth Brito no Google Maps</figcaption>
+          </figure></div></details>
+      <p class="gmx-attrib">Atribuicao: fotos publicas do Google Maps. Clique para abrir em tamanho maior.</p>
+    </section>
+    <section class="gmx gmx-data" id="ficha-google">
+      <div class="kicker">Ficha publica do Google Maps</div>
+      <h2>Informacoes verificadas no Google</h2>
+      <p class="lead">O que o Google mostra quando alguem pesquisa por este negocio. A ficha e parte do site.</p>
+      <div class="cards">
+      <div class="gmx-card gmx-card-wide">
+        <h3>Localizacao</h3>
+        <p>R. Carlos Ferrari, 1341, Rebelo, Garça - São Paulo, 17400-000</p>
+        <p><strong>Plus Code:</strong> Q8RM+29 Rebelo, Garça - SP</p>
+        <p><strong>Coordenadas:</strong> -22.2099339, -49.6665845</p>
+        <div class="gmx-btns">
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=-22.2099339,-49.6665845" target="_blank" rel="noopener">Tracar rota</a>
+          <a href="https://www.google.com/maps/place/Pet+Shop+e+Casa+de+Ra%C3%A7%C3%A3o+Agropet+Molina/@-22.21258,-49.6548,13z/data=!4m6!3m5!1s0x94bfb9ded009e81d:0x103b961991a834f2!8m2!3d-22.2099339!4d-49.6665845!16s%2Fg%2F11ryctnb0s?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Abrir no Google Maps</a>
+          
+        </div>
+      </div>
+      <div class="gmx-card">
+        <h3>Contato</h3>
+        <p><strong>Telefone:</strong> <a href="tel:14981768204">(14) 98176-8204</a></p>
+        <p><strong>WhatsApp:</strong> <a href="https://wa.me/5514981768204" target="_blank" rel="noopener">(14) 98176-8204</a></p>
+        
+        
+      </div>
+      <div class="gmx-card">
+        <h3>Categorias no Google</h3>
+        <ul><li>Pet Shop</li><li>Loja de ração</li><li>Loja de suprimentos para animais de estimação</li></ul>
+      </div>
+      <div class="gmx-card gmx-card-wide">
+        <h3>Horarios da semana</h3>
+        <table style="width:100%;border-collapse:collapse">
+          <tbody><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Segunda</th><td style="padding:6px 8px;color:var(--g-ink)">09:30–19:30</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Terca</th><td style="padding:6px 8px;color:var(--g-muted)">Fechado</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Quarta</th><td style="padding:6px 8px;color:var(--g-ink)">09:30–19:30</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Quinta</th><td style="padding:6px 8px;color:var(--g-ink)">09:30–19:30</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Sexta (hoje)</th><td style="padding:6px 8px;color:var(--g-ink)">09:30–19:30</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Sabado</th><td style="padding:6px 8px;color:var(--g-muted)">Fechado</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Domingo</th><td style="padding:6px 8px;color:var(--g-ink)">09:00–12:00</td></tr></tbody>
+        </table>
+      </div>
+      <div class="gmx-card">
+        <h3>Reputacao no Google</h3>
+        <div class="gmx-rating"><span class="num">5,0</span><span class="stars">★★★★★</span></div>
+        <p>97 avaliacoes</p>
+        
+          <div class="gmx-bars"><span>5★</span><span class="bar"><i style="width:99%"></i></span><span style="text-align:right;color:var(--g-muted)">99%</span></div>
+        
+          <div class="gmx-bars"><span>4★</span><span class="bar"><i style="width:1%"></i></span><span style="text-align:right;color:var(--g-muted)">1%</span></div>
+        
+          <div class="gmx-bars"><span>3★</span><span class="bar"><i style="width:0%"></i></span><span style="text-align:right;color:var(--g-muted)">0%</span></div>
+        
+          <div class="gmx-bars"><span>2★</span><span class="bar"><i style="width:0%"></i></span><span style="text-align:right;color:var(--g-muted)">0%</span></div>
+        
+          <div class="gmx-bars"><span>1★</span><span class="bar"><i style="width:0%"></i></span><span style="text-align:right;color:var(--g-muted)">0%</span></div>
+        
+        <p><a href="https://www.google.com/maps/place/Pet+Shop+e+Casa+de+Ra%C3%A7%C3%A3o+Agropet+Molina/@-22.21258,-49.6548,13z/data=!4m6!3m5!1s0x94bfb9ded009e81d:0x103b961991a834f2!8m2!3d-22.2099339!4d-49.6665845!16s%2Fg%2F11ryctnb0s?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Ler todas as avaliacoes</a></p>
+      </div>
+      <div class="gmx-card">
+        <h3>Comodidades e servicos</h3>
+        <ul class="gmx-chips"><li>Entrada com acessibilidade para pessoas em cadeira de rodas</li></ul>
+      </div>
+    <div class="gmx-card gmx-card-wide">
+      <details class="gmx-technical">
+        <summary>Dados tecnicos do perfil</summary>
+        <p><strong>Place ID:</strong> ChIJHegJ0N65v5QR8jSokRmWOxA<br><strong>CID:</strong> 1169693564794844402<br><strong>Data ID:</strong> 0x94bfb9ded009e81d:0x103b961991a834f2<br><strong>Fuso:</strong> America/Sao_Paulo<br><strong>Proprietario:</strong> Pet Shop e Casa de Ração Agropet Molina (proprietário)</p>
+      </details>
+    </div></div>
+      <p class="gmx-attrib">Fonte: perfil publico no Google Maps, consultado em 11/12/2026.</p>
+    </section><section class="cta" id="contato">
+  <div class="wrap">
+    <p class="eyebrow" style="color:#c8d8cf">Agende agora</p>
+    <h2>Cuidar do seu pet começa aqui.</h2>
+    <p>Fale com a gente pelo WhatsApp e garanta o melhor cuidado para quem você ama.</p>
+    <a href="https://wa.me/5514981768204" class="btn" target="_blank" rel="noopener">Chamar no WhatsApp <span class="arr">↗</span></a>
+  </div>
+</section>
+
+<div class="wrap">
+  <footer>
+    <div>© 2026 Pet Shop e Casa de Ração Agropet Molina — Rebelo, Garça</div>
+    <div><a href="https://www.google.com/maps/place/Pet+Shop+e+Casa+de+Ra%C3%A7%C3%A3o+Agropet+Molina/@-22.21258,-49.6548,13z/data=!4m6!3m5!1s0x94bfb9ded009e81d:0x103b961991a834f2!8m2!3d-22.2099339!4d-49.6665845!16s%2Fg%2F11ryctnb0s?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Ver no Google Maps</a></div>
+  </footer>
+</div>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Pet Shop e Casa de Ração Agropet Molina","telephone":"(14) 98176-8204","address":{"@type":"PostalAddress","streetAddress":"R. Carlos Ferrari, 1341","addressLocality":"Garça","addressRegion":"São Paulo","postalCode":"17400-000","addressCountry":"BR"},"aggregateRating":{"@type":"AggregateRating","ratingValue":5,"reviewCount":97},"image":["assets/foto-1.jpg","assets/foto-2.jpg","assets/foto-3.jpg","assets/foto-4.png"],"geo":{"@type":"GeoCoordinates","latitude":-22.2099339,"longitude":-49.6665845},"sameAs":["https://www.google.com/maps/place/Pet+Shop+e+Casa+de+Ra%C3%A7%C3%A3o+Agropet+Molina/@-22.21258,-49.6548,13z/data=!4m6!3m5!1s0x94bfb9ded009e81d:0x103b961991a834f2!8m2!3d-22.2099339!4d-49.6665845!16s%2Fg%2F11ryctnb0s?hl=pt&entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D"],"hasMap":"https://www.google.com/maps/place/Pet+Shop+e+Casa+de+Ra%C3%A7%C3%A3o+Agropet+Molina/@-22.21258,-49.6548,13z/data=!4m6!3m5!1s0x94bfb9ded009e81d:0x103b961991a834f2!8m2!3d-22.2099339!4d-49.6665845!16s%2Fg%2F11ryctnb0s?hl=pt&entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D","identifier":"ChIJHegJ0N65v5QR8jSokRmWOxA / 1169693564794844402 / 0x94bfb9ded009e81d:0x103b961991a834f2","knowsAbout":["Pet Shop","Loja de ração","Loja de suprimentos para animais de estimação"],"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Acessibilidade: Entrada com acessibilidade para pessoas em cadeira de rodas","value":true}],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":"Monday","opens":"09:30","closes":"19:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Wednesday","opens":"09:30","closes":"19:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Thursday","opens":"09:30","closes":"19:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"09:30","closes":"19:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"09:00","closes":"12:00"}],"review":[{"@type":"Review","author":{"@type":"Person","name":"Marcelo costelinha"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Ótimo, bom produtos atendimento de qualidade ambiente legal, ☺️☺️","datePublished":"2023-09-28T12:46:52.989806Z"},{"@type":"Review","author":{"@type":"Person","name":"Carlos Sitta"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Ótimo atendimento e bons preços","datePublished":"2026-02-15T22:26:06.561962Z"},{"@type":"Review","author":{"@type":"Person","name":"Ruth Brito"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Ótimo atendimento e preço bom, super indico 👏👏 …","datePublished":"2023-02-22T18:19:49.133829Z"},{"@type":"Review","author":{"@type":"Person","name":"Maria Thereza dos Santos Pereira"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Muito bom!  Antedimento de primeira e com preço excelente 👏","datePublished":"2024-01-22T20:57:09.501212Z"},{"@type":"Review","author":{"@type":"Person","name":"Marcelo Bonadio"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Atendimento rápido pelo telefone, me apresentou uma boa opção ao que procurava, completando o atendimento pelo WhatsApp, com fotos do produto. Loja de fácil localização e bem organizada.","datePublished":"2024-04-11T19:51:31.402093Z"}]}</script>
+</body>
+</html>
